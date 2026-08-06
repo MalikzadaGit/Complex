@@ -18,6 +18,10 @@ nav{
     padding:20px 60px;
 }
 
+.img{
+    max-width: 100%;
+    height:auto;
+}
 nav h2{
     color:white;
 }
