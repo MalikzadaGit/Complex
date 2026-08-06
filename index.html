@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Malikzada Medical Complex</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <h2>Malikzada Medical Complex</h2>
+
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Departments</a></li>
+                <li><a href="#">Doctors</a></li>
+                <li><a href="#">Services</a></li>
+                <li><a href="#">Appointment</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="about">
+
+    <div class="about-image">
+        <img src="Screenshot 2026-08-06 145509.png" alt="About Malikzada Medical Complex">
+    </div>
+
+    <div class="about-content">
+        <h2>About Malikzada Medical Complex</h2>
+
+        <p>
+            Malikzada Medical Complex is committed to providing high-quality,
+            patient-centered healthcare with experienced doctors, advanced
+            medical technology, and compassionate care for every patient.
+        </p>
+
+        <h3>Our Mission</h3>
+        <p>
+            To improve the health of our community through excellent medical
+            services, innovation, and compassion.
+        </p>
+
+        <h3>Our Vision</h3>
+        <p>
+            To become one of the leading healthcare providers recognized for
+            quality, trust, and patient satisfaction.
+        </p>
+    </div>
+
+</section>
+
+    <section class="hero">
+        <h1>Your Health, Our Priority</h1>
+        <p>Providing high-quality healthcare with experienced doctors and modern facilities.</p>
+
+        <button>Book Appointment</button>
+    </section>
+
+    <script src="js/script.js"></script>
+
+
+    <section class="doctors">
+
+    <h2>Our Specialist Doctors</h2>
+    <p>Meet our experienced and highly qualified medical professionals.</p>
+
+    <div class="doctor-container">
+
+        <div class="doctor-card">
+            <img src="download.jpg" alt="Doctor">
+            <h3>Dr. Ahmad Khan</h3>
+            <h4>Cardiologist</h4>
+            <p>10+ years of experience in heart care and cardiovascular treatment.</p>
+        </div>
+
+        <div class="doctor-card">
+            <img src="images.jpg" alt="Doctor">
+            <h3>Dr. Sara Ali</h3>
+            <h4>Pediatrician</h4>
+            <p>Specialist in children's health with compassionate patient care.</p>
+        </div>
+
+        <div class="doctor-card">
+            <img src="images (1).jpg" alt="Doctor">
+            <h3>Dr. Mohammad Rahimi</h3>
+            <h4>Neurologist</h4>
+            <p>Expert in diagnosing and treating disorders of the nervous system.</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<section class="departments">
+
+    <h2>Our Medical Departments</h2>
+    <p>We provide comprehensive healthcare services through our specialized departments.</p>
+
+    <div class="department-container">
+
+        <div class="department-card">
+            <h3>❤️ Cardiology</h3>
+            <p>Heart disease diagnosis, treatment, and cardiac care.</p>
+        </div>
+
+        <div class="department-card">
+            <h3>🧠 Neurology</h3>
+            <p>Expert care for brain, spine, and nervous system disorders.</p>
+        </div>
+
+        <div class="department-card">
+            <h3>👶 Pediatrics</h3>
+            <p>Complete healthcare services for infants and children.</p>
+        </div>
+
+        <div class="department-card">
+            <h3>🦴 Orthopedics</h3>
+            <p>Bone, joint, and muscle treatment with advanced techniques.</p>
+        </div>
+
+        <div class="department-card">
+            <h3>🧪 Laboratory</h3>
+            <p>Accurate laboratory tests with modern diagnostic equipment.</p>
+        </div>
+
+        <div class="department-card">
+            <h3>🚑 Emergency</h3>
+            <p>24/7 emergency medical care with rapid response services.</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<section class="services">
+
+    <h2>Our Medical Services</h2>
+    <p>We provide quality healthcare services with modern medical technology.</p>
+
+    <div class="service-container">
+
+        <div class="service-card">
+            <h3>🚑 Ambulance Service</h3>
+            <p>24/7 emergency ambulance service with trained medical staff.</p>
+        </div>
+
+        <div class="service-card">
+            <h3>💊 Pharmacy</h3>
+            <p>Well-stocked pharmacy providing genuine medicines around the clock.</p>
+        </div>
+
+        <div class="service-card">
+            <h3>🏥 Intensive Care Unit (ICU)</h3>
+            <p>Advanced critical care for patients requiring continuous monitoring.</p>
+        </div>
+
+        <div class="service-card">
+            <h3>🩻 Radiology</h3>
+            <p>Digital X-Ray, CT Scan, MRI, and ultrasound services.</p>
+        </div>
+
+        <div class="service-card">
+            <h3>🧪 Laboratory</h3>
+            <p>Fast and accurate diagnostic testing with modern equipment.</p>
+        </div>
+
+        <div class="service-card">
+            <h3>❤️ Health Checkups</h3>
+            <p>Complete health screening packages for individuals and families.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="appointment">
+
+    <h2>Book an Appointment</h2>
+    <p>Fill out the form below and our team will contact you shortly.</p>
+
+    <form id="appointmentForm">
+
+        <input type="text" placeholder="Full Name" required>
+
+        <input type="email" placeholder="Email Address" required>
+
+        <input type="tel" placeholder="Phone Number" required>
+
+        <select required>
+            <option value="">Select Department</option>
+            <option>Cardiology</option>
+            <option>Neurology</option>
+            <option>Pediatrics</option>
+            <option>Orthopedics</option>
+            <option>Laboratory</option>
+            <option>Emergency</option>
+        </select>
+
+        <input type="date" required>
+
+        <textarea placeholder="Describe your problem..." rows="5"></textarea>
+
+        <button type="submit">Book Appointment</button>
+
+    </form>
+
+</section>
+
+
+<section class="testimonials">
+
+    <h2>What Our Patients Say</h2>
+    <p>Trusted by our patients for quality healthcare and compassionate service.</p>
+
+    <div class="testimonial-container">
+
+        <div class="testimonial-card">
+            <p>
+                "The doctors and staff provided excellent care. 
+                I am very satisfied with the service."
+            </p>
+            <h3>- Ahmad Rahimi</h3>
+        </div>
+
+        <div class="testimonial-card">
+            <p>
+                "Modern facilities and professional doctors. 
+                I highly recommend Malikzada Medical Complex."
+            </p>
+            <h3>- Fatima Noor</h3>
+        </div>
+
+        <div class="testimonial-card">
+            <p>
+                "Fast emergency service and friendly medical team."
+            </p>
+            <h3>- Mohammad Ali</h3>
+        </div>
+
+    </div>
+
+</section>
+
+
+
+
+
+<section class="contact">
+
+    <h2>Contact Us</h2>
+    <p>We are always ready to help you with your healthcare needs.</p>
+
+    <div class="contact-container">
+
+        <div class="contact-box">
+            <h3>📍 Address</h3>
+            <p>Kabul, Afghanistan</p>
+        </div>
+
+        <div class="contact-box">
+            <h3>📞 Phone</h3>
+            <p>+93 XXX XXX XXX</p>
+        </div>
+
+        <div class="contact-box">
+            <h3>📧 Email</h3>
+            <p>info@malikzadamedical.com</p>
+        </div>
+
+        <div class="contact-box">
+            <h3>🕒 Working Hours</h3>
+            <p>24 Hours / 7 Days</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<section class="gallery">
+
+    <h2>Our Medical Gallery</h2>
+    <p>A look inside Malikzada Medical Complex.</p>
+
+    <div class="gallery-container">
+
+        <img src="download (1).jpg" alt="Hospital">
+        <img src="images (2).jpg" alt="Hospital">
+        <img src="images (3).jpg" alt="Hospital">
+        <img src="images (4).jpg" alt="Hospital">
+
+    </div>
+
+</section>
+
+
+<section class="owner">
+<h3 style="text-align: center; color: blue;" >Owner of The Hospital</h3>
+
+<h1 style="text-align: center;">Engineer Mohammad Qahar Malikzada</h1>
+<div class="image">
+<img src="Screenshot 2026-08-06 153532.png" alt="Malikzada">
+</div>
+
+
+
+
+</section>
+
+<footer>
+
+    <h3>Malikzada Medical Complex</h3>
+
+    <p>
+        Providing trusted healthcare services with modern facilities
+        and experienced medical professionals.
+    </p>
+
+    <div class="social-links">
+        <a href="#">Facebook</a>
+        <a href="#">Twitter</a>
+        <a href="#">Instagram</a>
+    </div>
+
+    <p class="copyright">
+        © 2026 Malikzada Medical Complex. All Rights Reserved.
+    </p>
+
+</footer>
+<div id="message"></div>
+</body>
+</html>
